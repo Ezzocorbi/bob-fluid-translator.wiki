@@ -57,4 +57,9 @@ The left and right arrow in the adapter's GUI let you select the tank of the con
 
 The adapter will use the task that you selected.
 
+# Applied Energistics
+
+If you play with AE2's [Fluid Crafting](https://www.curseforge.com/minecraft/mc-mods/ae2-fluid-crafting) addon, you can use fluid adapters to connect your NTM machines to an ME network
+
+![output](https://github.com/user-attachments/assets/35f0f041-572a-4edc-9f5f-92620c0fd730)
 
