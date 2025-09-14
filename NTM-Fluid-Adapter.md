@@ -2,7 +2,7 @@
 
 # The basics
 
-Machines in NTM don't work with other mods, but you already know this. For example, I can't use Thermal Dynamics fluiducts to extract inside water from this tank
+Machines in NTM don't work with other mods, but you already know this. For example, I can't use Thermal Dynamics fluiducts to extract water from this tank
 
 <img width="744" height="488" alt="2025-09-13_14 30 05" src="https://github.com/user-attachments/assets/31ee82a3-55b0-4fa3-afb7-53834b91a1f1" />
 
