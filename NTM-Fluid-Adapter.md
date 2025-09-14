@@ -6,19 +6,23 @@ Machines in NTM don't work with other mods, but you already know this. For examp
 
 <img width="744" height="488" alt="2025-09-13_14 30 05" src="https://github.com/user-attachments/assets/31ee82a3-55b0-4fa3-afb7-53834b91a1f1" />
 
-Let's place a Fluid Adapter in front of the tank
+Let's place a Fluid Adapter in front of the tank, then we need to connect it to the tank: SHIFT + RIGHT-CLICK on the output side.
 
-<img width="744" height="488" alt="2025-09-13_14 30 59" src="https://github.com/user-attachments/assets/064aab89-df39-48b3-84c6-3926cb3fc107" />
 
-Then we need to connect it to the tank: SHIFT + RIGHT-CLICK on the output side.
+![output1](https://github.com/user-attachments/assets/8272214e-6aef-44ac-9bca-b3167067978c)
+
+
 
 This will set the input on the opposite side
 
-<img width="744" height="488" alt="2025-09-13_14 31 50" src="https://github.com/user-attachments/assets/116a5f66-115f-454b-92db-0fc20d0ec169" />
-
 Now you can use the adapter as a direct connection to the tank that works with Forge fluids
 
-<img width="744" height="488" alt="2025-09-13_14 32 21" src="https://github.com/user-attachments/assets/0fdcb875-7eaf-4de1-a390-70cdc6abef41" />
+![output2](https://github.com/user-attachments/assets/405247e8-f162-4bd1-8cc1-18ff5b81fbf6)
+
+The adapter lets you insert and extract fluids from the tank by converting them to Forge fluids
+
+![output3](https://github.com/user-attachments/assets/c3dd7045-83e2-47f3-afb1-532def94fdc2)
+
 
 # The adapter's GUI
 When you open the GUI you see how much fluid is store in the connected tank
@@ -37,7 +41,7 @@ This button changes how the adapter behaves when it drains the last drop of flui
 - The empty bucket means "the tank will forget its fluid identifier when it becomes empty"
 - The full bucket means "the tank will keep its fluid identifier when it becomes empty" (this is the default behavior in NTM)
 
-You can use the empty bucket when you need to change the stored fluid without manually resetting the fluid identifier inside the tank:
+You can use the empty bucket when you want the tank to accept a different fluid from the adapter after it becomes empty
 
 ![empty_tank](https://github.com/user-attachments/assets/8555066e-d7e1-499e-83f0-06993855afd5)
 
