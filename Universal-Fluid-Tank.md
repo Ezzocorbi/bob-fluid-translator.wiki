@@ -14,3 +14,13 @@ Inserting a Forge fluid into an empty tank will set the fluid identifier automat
 
 
 ![output](https://github.com/user-attachments/assets/c01894e4-62f4-4e85-8afc-b35b4304d08d)
+
+# Transfer from GUI
+
+Universal tanks work with
+- vanilla buckets
+- fluid containers from most mods
+- fluid containers from NTM
+
+![output](https://github.com/user-attachments/assets/dea3fe3b-80d1-4556-9ed3-52d4b6d8b95c)
+
