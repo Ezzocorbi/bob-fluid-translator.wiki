@@ -12,5 +12,5 @@ When inserting a fluid from an NTM machine, you need to set the fluid identifier
 
 Inserting a Forge fluid into an empty tank will set the fluid identifier automatically
 
-https://github.com/user-attachments/assets/1d30d632-d00b-483f-971d-5bc1eb23e6d3
 
+![output](https://github.com/user-attachments/assets/c01894e4-62f4-4e85-8afc-b35b4304d08d)
