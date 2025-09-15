@@ -25,7 +25,7 @@ The adapter lets you insert and extract fluids from the tank by converting them 
 
 
 # The adapter's GUI
-When you open the GUI you see how much fluid is store in the connected tank
+When you open the GUI you see how much fluid is stored in the connected tank
 
 <img width="744" height="488" alt="2025-09-14_13 19 38" src="https://github.com/user-attachments/assets/efeb559f-6d3d-4293-abea-b10063481fdd" />
 
