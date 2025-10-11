@@ -55,7 +55,7 @@ The left and right arrow in the adapter's GUI let you select the tank of the con
 
 ![cycle_tanks](https://github.com/user-attachments/assets/9f410df1-239a-44c9-a536-0224fe6fab5d)
 
-The adapter will use the task that you selected.
+The adapter will use the tank that you selected.
 
 # Applied Energistics
 
