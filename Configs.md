@@ -1,6 +1,7 @@
 # Fluid blacklist
 
 The `NONE` fluid is in the blacklist by default and cannot be removed (it will stay blacklisted even you delete the line containing it).
+
 All other fluids can be added to and removed from the blacklist according to your preferences.
 
 # Custom mappings
