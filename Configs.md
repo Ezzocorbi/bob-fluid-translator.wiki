@@ -21,9 +21,10 @@ NTM fluid - Forge fluid
 
 The left side specifies the NTM fluid ID, and the right side specifies the Forge fluid ID.
 
-> 🔗 You can find all NTM fluid IDs in the [Fluids.java](https://github.com/HbmMods/Hbm-s-Nuclear-Tech-GIT/blob/master/src/main/java/com/hbm/inventory/fluid/Fluids.java) file.  
+> [!TIP]
+> You can find all NTM fluid IDs in the [Fluids.java](https://github.com/HbmMods/Hbm-s-Nuclear-Tech-GIT/blob/master/src/main/java/com/hbm/inventory/fluid/Fluids.java) file.  
 >
-> 💡 To view all Forge fluids registered in your game, use the `/dumpregistry` command provided by [BdLib](https://www.curseforge.com/minecraft/mc-mods/bdlib).
+> To view all Forge fluids registered in your game, use the `/dumpregistry` command provided by [BdLib](https://www.curseforge.com/minecraft/mc-mods/bdlib).
 
 For example, the default mapping:
 ```
