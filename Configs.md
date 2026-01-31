@@ -81,3 +81,6 @@ The default value `_fluid` is intentionally preserved to avoid breaking existing
 Changing the suffix in an existing save may cause previously registered Forge fluids to no longer match their original IDs, potentially leading to missing fluids, broken blocks, or invalid containers.
 
 For this reason, it is **not recommended to change the suffix mid-playthrough**.
+
+> [!NOTE]
+> Older versions of the mod appended the suffix by default for [balance reasons](https://github.com/Ezzocorbi/bob-fluid-translator/wiki/Fluid-ID-suffix), but you can choose to remove it if you're starting a new playthrough and prefer mod compatibility over strict balance.
