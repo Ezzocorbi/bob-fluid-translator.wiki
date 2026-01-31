@@ -38,7 +38,7 @@ Doing so will:
 
 This choice is left to the player, depending on whether **balance** or **compatibility** is more important for their modpack.
 
-## Backward compatibility
+# Backward compatibility
 The default value `_fluid` is intentionally preserved to avoid breaking existing worlds.
 Changing the suffix in an existing save may cause previously registered Forge fluids to no longer match their original IDs, potentially leading to missing fluids, broken blocks, or invalid containers.
 
