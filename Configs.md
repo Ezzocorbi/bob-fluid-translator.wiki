@@ -66,7 +66,7 @@ This mapping is required for Watz fluid to be associated with poisonous mud beca
 This section is the related to the config `suffix`:
 ```
 # Suffix used for automatically generated Forge fluid IDs.
-    # Set to empty string "" for better mod compatibility.
+    # Set to empty string for better mod compatibility.
     # Default value "_fluid" is kept for backward compatibility with
     # older versions of this mod, to avoid breaking existing worlds. [default: _fluid]
     S:suffix=_fluid
